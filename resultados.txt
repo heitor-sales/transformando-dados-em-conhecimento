@@ -1,0 +1,100 @@
+Pergunta 1 - Top 10 clientes:
+    ClienteID       ClienteNome       Vendas
+61       63.0         Grunewald  201320.4531
+18       19.0        Th Fashing  152114.7892
+36       37.0           Boleros  131133.1451
+22       23.0           Champes   91362.1350
+31       32.0  The Corner Store   82519.8235
+0         1.0       Eintrach GS   75153.5245
+78       80.0         Don Balón   68265.6625
+43       44.0           Warp AG   65815.9770
+71       73.0       Rode & Vite   59976.9277
+77       79.0        Boombastic   50922.4655
+
+Pergunta 2 - Top 3 países:
+   ClientePaís       Vendas
+8      Germany  519553.7336
+19         USA  186313.2205
+7       France  175565.3015
+
+Pergunta 3 - Categorias Brasil:
+     CategoriaNome      Vendas
+7      Womens wear  60941.7265
+6        Sportwear  19509.4255
+0         Babywear  10367.2100
+5   Men´s Footwear   9467.7425
+3  Ladies´Footwear   7798.5190
+4    Men´s Clothes   6158.0640
+1     Bath Clothes   3407.7050
+2  Children´s wear   2752.4250
+
+Pergunta 4 - Frete por transportadora:
+   TransportadoraID     Frete TransportadoraNome
+0               2.0  70897.82     Global Express
+1               1.0  19843.83   General Shipping
+2               3.0  18771.69    Great Logistics
+
+Pergunta 5 - Principais clientes Men’s Footwear Alemanha:
+    ClienteID       ClienteNome      Vendas
+8        63.0         Grunewald  36514.2575
+5        44.0           Warp AG  22265.5280
+0         1.0       Eintrach GS  18968.8550
+2        17.0       Gluderstedt  18580.4805
+9        79.0        Boombastic  18264.8780
+3        25.0        Halle Köln   9042.5260
+7        56.0   Casual Clothing   6538.8350
+4        39.0  Noch Einmal GMBH   4100.6875
+10       86.0       Autokleider   2285.3825
+1         6.0       Man Kleider   1108.0000
+
+Pergunta 6 - Vendedores que mais dão desconto EUA:
+   VendedorID   Desconto    VendedorNome
+0         1.0  7415.1295    Gael Monfils
+1         3.0  1160.0540  Yannick Sinner
+2         2.0   733.7770  Martina Hingis
+3         9.0   404.5500      Cori Gauff
+
+Pergunta 7 - Fornecedores maior margem Womens Wear:
+   FornecedorID   _margem$_  FornecedorNome
+0          23.0  81839.9408   Pälsii Sports
+1          18.0  20675.2166      Baby Dress
+2          20.0  10019.1193  Wills Surfwear
+3          24.0   9165.0332  Great Outdoors
+4           2.0   4884.9949   Global Outlet
+5          16.0   2304.5883     L.A. Sports
+6          12.0   2192.3847     Luis Vilton
+7           7.0   1845.2659    Tennis Place
+8           3.0   1810.7737        Netshoes
+9           1.0   1273.9987       USA Jeans
+
+Pergunta 8 - Vendas 2009-2012:
+      Ano       Vendas
+0  2009.0   87666.2940
+1  2010.0  370788.5561
+2  2011.0  641719.4091
+3  2012.0  682973.4414
+Tendência do faturamento: Crescendo
+
+Pergunta 9 - Clientes Men’s Footwear 2013 por cidade:
+Empty DataFrame
+Columns: [ClienteID, ClienteNome, ClienteCidade, Vendas]
+Index: []
+⚠️ Nenhum dado encontrado para Pergunta 9.
+
+Pergunta 10 - Vendas Europa por país:
+    ClientePaís       Vendas
+5       Germany  519553.7336
+4        France  175565.3015
+14           UK  167101.3462
+6       Ireland  131133.1451
+2       Denmark   59976.9277
+12       Sweden   57162.0125
+0       Austria   54468.4860
+11        Spain   28460.2330
+10     Portugal   14230.5470
+1       Belgium   13952.7100
+13  Switzerland   12855.0350
+7         Italy   12205.3090
+3       Finland    6457.6630
+9        Poland    3977.1800
+8        Norway     193.3600

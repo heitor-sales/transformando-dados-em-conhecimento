@@ -1,0 +1,43 @@
+Grupo: Heitor Sales, Lucas André e Rafael Luckwu
+
+Tempo gasto para produzir os resultados:
+
+análise dos requisitos: 15 minutos
+preparação da infraestrutura: 20 minutos
+implementação da solução: 2 horas
+
+Total = 2h35min
+
+Tecnologias utilizadas
+
+Python 3.x: linguagem de programação principal, escolhida pela facilidade de manipulação de dados e geração de gráficos.
+Pandas: biblioteca para leitura, limpeza, transformação e análise de dados tabulares.
+Matplotlib: biblioteca de visualização, usada para gerar gráficos claros e ilustrativos de cada análise.
+Expressões regulares (re): utilizadas para filtrar nomes de categorias e tratar formatos numéricos complexos.
+CSV: formato de dados utilizado para armazenar e importar as tabelas originais.
+
+Metodologia de Desenvolvimento e Análise de Dados
+
+1. Carga e Diagnóstico de Dados O processo começou com a importação das bases de dados (Vendas Globais.csv, Fornecedores.csv, Transportadoras.csv e Vendedores.csv) via Pandas. Realizou-se uma varredura exploratória para mapear a natureza das variáveis, separando dados quantitativos, categorias e campos temporais essenciais para o atendimento dos requisitos.
+
+2. Limpeza e Padronização Para garantir a integridade dos cálculos:
+
+Ajuste de Tipagem: Conversão de strings para formatos numéricos e tratamento de datas com pd.to_datetime para possibilitar segmentações por período.
+
+Consistência de Colunas: Verificação preventiva da existência de campos nos datasets para mitigar falhas de execução.
+
+3. Processamento e Sumarização A lógica de negócio foi aplicada através de técnicas de agrupamento (groupby) e operações matemáticas:
+
+Segmentação: Filtros específicos por geografia (ex: Brasil, EUA), gênero de produto ou períodos anuais.
+
+Totalização: Consolidação de métricas-chave, como faturamento por cliente, desempenho de categorias e concessão de descontos por equipe de vendas.
+
+4. Ranking e Triagem de Resultados Após o processamento, os dados foram organizados por ordem de importância (sort_values). Foram extraídos recortes dos "Top N" (como os 10 maiores faturamentos ou os 3 principais fornecedores) para direcionar o foco aos resultados mais impactantes.
+
+5. Comunicação Visual com Matplotlib A tradução dos números em insights foi feita por meio de gráficos personalizados:
+
+Gráficos de Barras (Horizontais e Verticais): Utilizados para comparar nomes de clientes, países ou transportadoras de forma intuitiva.
+
+Gráficos de Séries Temporais: Aplicação de linhas para monitorar a evolução do faturamento e identificar padrões de crescimento.
+
+6. Modelagem de Métricas e Robustez Além das somas básicas, foram criados indicadores avançados, como a margem bruta (lucratividade por fornecedor). O fluxo contou ainda com um tratamento rigoroso de valores nulos (preenchidos com zero) e travas de segurança para evitar a geração de gráficos vazios caso os filtros não retornassem dados.
